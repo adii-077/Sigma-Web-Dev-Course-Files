@@ -1,6 +1,6 @@
 // math.js
 // This file is a MODULE. Whatever we don't put in module.exports
-// stays completely private to this file.
+// stays completely private to this file
 
 function add(a, b) {
     return a + b;

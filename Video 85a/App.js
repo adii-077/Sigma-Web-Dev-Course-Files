@@ -11,4 +11,4 @@ console.log(m.divide(10, 2));   // 5
 
 // Try uncommenting the next line and running this file.
 // It will throw an error, because secretMessage was never exported.
-// console.log(m.secretMessage);
+// console.log(m.secretMessage); .

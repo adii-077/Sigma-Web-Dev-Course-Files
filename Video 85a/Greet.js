@@ -10,7 +10,7 @@ function gn(n) {
     return `Good night, ${n}!`;
 }
 
-// Notice: no curly braces { } here.
+// Notice: no curly braces { } here...
 // We're exporting the function itself directly, not an object containing it.
 module.exports = {
     greet, gm, gn

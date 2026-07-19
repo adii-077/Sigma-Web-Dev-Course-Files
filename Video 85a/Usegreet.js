@@ -1,6 +1,6 @@
 // useGreet.js
 // require() here gives us back exactly what greet.js exported —
-// which is just the function itself, not an object holding it.
+// which is just the function itself, not an object holding it
 
 const g = require('./Greet.js');
 
