@@ -1,14 +1,13 @@
 let a = [1, 93, 5, 6, 88]
 
-
-// for (let index = 0; index < a.length; index++) {
-//     const element = a[index];
-//     console.log(element)
-    
+// for (let i = 0; i < a.length; i++) {
+//     const e = a[i];
+//     console.log(e)
 // }
 
-// a.forEach((value, index, arr)=>{
-//     console.log(value, index, arr)
+// a.forEach((value)=>{
+//     console.log(value)
+//     console.log(value*2)
 // })
 
 // let obj = {
@@ -23,6 +22,6 @@ let a = [1, 93, 5, 6, 88]
 //     }
 // }
 
-for (const value of a) {
-    console.log(value)
-}
+// for (const value of a) {
+//     console.log(value)
+// }

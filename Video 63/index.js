@@ -10,7 +10,9 @@ arr[0] = 5666;
 // console.log(arr[4])
 
 console.log(arr.toString())
-console.log(arr.join(" and "))
+console.log(arr.join(" or "))
+
+// console.log(arr)
 
 
  
