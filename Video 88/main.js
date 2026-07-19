@@ -26,7 +26,6 @@ app.get('/blog/:slug', (req, res) => {
     // For URL: http://localhost:3000/blog/intro-to-padosi?mode=dark&region=in
     console.log(req.params) // will output { slug: 'intro-to-padosi' }
     console.log(req.query) // will output { mode: 'dark', region: 'in' }
-
     res.send(`hello ${req.params.slug}`)
 })
 

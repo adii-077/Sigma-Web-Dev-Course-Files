@@ -7,9 +7,9 @@
 </head>
 <body>
     <script>
-        async function testPost(){
+        async function testPost() {
             let a = await fetch("/", {method: "PUT"})
-            let b = await a.text()
+            let b = await a.text()  
             console.log(b)
         }
 
